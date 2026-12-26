@@ -1,0 +1,143 @@
+{
+  "images" : [
+    {
+      "size" : "22x22",
+      "platform" : "watchos",
+      "filename" : "44.png",
+      "scale" : "2x",
+      "idiom" : "universal"
+    },
+    {
+      "idiom" : "universal",
+      "scale" : "2x",
+      "platform" : "watchos",
+      "size" : "24x24",
+      "filename" : "48.png"
+    },
+    {
+      "scale" : "2x",
+      "filename" : "55.png",
+      "idiom" : "universal",
+      "platform" : "watchos",
+      "size" : "27.5x27.5"
+    },
+    {
+      "size" : "29x29",
+      "idiom" : "universal",
+      "platform" : "watchos",
+      "filename" : "58.png",
+      "scale" : "2x"
+    },
+    {
+      "size" : "30x30",
+      "platform" : "watchos",
+      "idiom" : "universal",
+      "scale" : "2x",
+      "filename" : "60.png"
+    },
+    {
+      "filename" : "64.png",
+      "scale" : "2x",
+      "size" : "32x32",
+      "platform" : "watchos",
+      "idiom" : "universal"
+    },
+    {
+      "platform" : "watchos",
+      "idiom" : "universal",
+      "scale" : "2x",
+      "filename" : "66.png",
+      "size" : "33x33"
+    },
+    {
+      "filename" : "80.png",
+      "scale" : "2x",
+      "idiom" : "universal",
+      "platform" : "watchos",
+      "size" : "40x40"
+    },
+    {
+      "idiom" : "universal",
+      "filename" : "87.png",
+      "size" : "43.5x43.5",
+      "platform" : "watchos",
+      "scale" : "2x"
+    },
+    {
+      "filename" : "88.png",
+      "scale" : "2x",
+      "platform" : "watchos",
+      "idiom" : "universal",
+      "size" : "44x44"
+    },
+    {
+      "idiom" : "universal",
+      "scale" : "2x",
+      "platform" : "watchos",
+      "filename" : "92.png",
+      "size" : "46x46"
+    },
+    {
+      "platform" : "watchos",
+      "size" : "50x50",
+      "idiom" : "universal",
+      "filename" : "100.png",
+      "scale" : "2x"
+    },
+    {
+      "size" : "51x51",
+      "scale" : "2x",
+      "platform" : "watchos",
+      "idiom" : "universal",
+      "filename" : "102.png"
+    },
+    {
+      "scale" : "2x",
+      "filename" : "108.png",
+      "size" : "54x54",
+      "platform" : "watchos",
+      "idiom" : "universal"
+    },
+    {
+      "filename" : "172.png",
+      "size" : "86x86",
+      "platform" : "watchos",
+      "scale" : "2x",
+      "idiom" : "universal"
+    },
+    {
+      "filename" : "196.png",
+      "scale" : "2x",
+      "idiom" : "universal",
+      "platform" : "watchos",
+      "size" : "98x98"
+    },
+    {
+      "scale" : "2x",
+      "size" : "108x108",
+      "platform" : "watchos",
+      "filename" : "216.png",
+      "idiom" : "universal"
+    },
+    {
+      "filename" : "234.png",
+      "platform" : "watchos",
+      "size" : "117x117",
+      "scale" : "2x",
+      "idiom" : "universal"
+    },
+    {
+      "filename" : "258.png",
+      "idiom" : "universal",
+      "size" : "129x129",
+      "platform" : "watchos",
+      "scale" : "2x"
+    },
+    {
+      "size" : "1024x1024",
+      "idiom" : "universal",
+      "platform" : "watchos",
+      "filename" : "1024.png"
+    }
+  ]
+}

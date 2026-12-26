@@ -1,0 +1,136 @@
+{
+  "images" : [
+    {
+      "filename" : "40.png",
+      "idiom" : "universal",
+      "size" : "20x20",
+      "platform" : "ios",
+      "scale" : "2x"
+    },
+    {
+      "filename" : "60.png",
+      "platform" : "ios",
+      "size" : "20x20",
+      "scale" : "3x",
+      "idiom" : "universal"
+    },
+    {
+      "scale" : "2x",
+      "size" : "29x29",
+      "platform" : "ios",
+      "filename" : "58.png",
+      "idiom" : "universal"
+    },
+    {
+      "filename" : "87.png",
+      "scale" : "3x",
+      "idiom" : "universal",
+      "platform" : "ios",
+      "size" : "29x29"
+    },
+    {
+      "filename" : "76.png",
+      "size" : "38x38",
+      "platform" : "ios",
+      "scale" : "2x",
+      "idiom" : "universal"
+    },
+    {
+      "scale" : "3x",
+      "filename" : "114.png",
+      "size" : "38x38",
+      "platform" : "ios",
+      "idiom" : "universal"
+    },
+    {
+      "size" : "40x40",
+      "scale" : "2x",
+      "platform" : "ios",
+      "idiom" : "universal",
+      "filename" : "80.png"
+    },
+    {
+      "platform" : "ios",
+      "size" : "40x40",
+      "idiom" : "universal",
+      "filename" : "120.png",
+      "scale" : "3x"
+    },
+    {
+      "idiom" : "universal",
+      "scale" : "2x",
+      "platform" : "ios",
+      "filename" : "120.png",
+      "size" : "60x60"
+    },
+    {
+      "filename" : "180.png",
+      "scale" : "3x",
+      "platform" : "ios",
+      "idiom" : "universal",
+      "size" : "60x60"
+    },
+    {
+      "idiom" : "universal",
+      "filename" : "128.png",
+      "size" : "64x64",
+      "platform" : "ios",
+      "scale" : "2x"
+    },
+    {
+      "filename" : "192.png",
+      "scale" : "3x",
+      "idiom" : "universal",
+      "platform" : "ios",
+      "size" : "64x64"
+    },
+    {
+      "platform" : "ios",
+      "idiom" : "universal",
+      "scale" : "2x",
+      "filename" : "136.png",
+      "size" : "68x68"
+    },
+    {
+      "filename" : "204.png",
+      "scale" : "3x",
+      "size" : "68x68",
+      "platform" : "ios",
+      "idiom" : "universal"
+    },
+    {
+      "size" : "76x76",
+      "platform" : "ios",
+      "idiom" : "universal",
+      "scale" : "2x",
+      "filename" : "152.png"
+    },
+    {
+      "size" : "76x76",
+      "idiom" : "universal",
+      "platform" : "ios",
+      "filename" : "228.png",
+      "scale" : "3x"
+    },
+    {
+      "scale" : "2x",
+      "filename" : "167.png",
+      "idiom" : "universal",
+      "platform" : "ios",
+      "size" : "83.5x83.5"
+    },
+    {
+      "idiom" : "universal",
+      "scale" : "3x",
+      "platform" : "ios",
+      "size" : "83.5x83.5",
+      "filename" : "250.png"
+    },
+    {
+      "size" : "1024x1024",
+      "platform" : "ios",
+      "filename" : "1024.png",
+      "idiom" : "universal"
+    }
+  ]
+}

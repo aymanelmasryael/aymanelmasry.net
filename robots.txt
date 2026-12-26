@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://aymanelmasry.net/sitemap.xml
